@@ -1,0 +1,11 @@
+[gd_scene load_steps=3 format=3 uid="uid://du1063va4xvf1"]
+
+[ext_resource type="AudioStream" uid="uid://cck3adhj42040" path="res://audio/DiscoDancingCaravan.mp3" id="1_0k51h"]
+[ext_resource type="Script" uid="uid://dk0jtmqigrwgq" path="res://startupmusic.gd" id="2_p8mlv"]
+
+[node name="startupmusic" type="AudioStreamPlayer"]
+stream = ExtResource("1_0k51h")
+autoplay = true
+max_polyphony = 40
+parameters/looping = true
+script = ExtResource("2_p8mlv")

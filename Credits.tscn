@@ -1,0 +1,72 @@
+[gd_scene load_steps=4 format=3 uid="uid://vrs8cgcqv6j5"]
+
+[ext_resource type="Texture2D" uid="uid://biyr6by2i548p" path="res://images/introberd.png" id="1_k2yj5"]
+[ext_resource type="Texture2D" uid="uid://b1as82kyhfcfu" path="res://images/bluberd.png" id="2_xic2l"]
+[ext_resource type="Script" uid="uid://cyadm8pa4ktqp" path="res://back2Start.gd" id="3_s70hm"]
+
+[node name="Node2D" type="Node2D"]
+
+[node name="ColorRect" type="ColorRect" parent="."]
+offset_left = -757.0
+offset_top = -314.0
+offset_right = -717.0
+offset_bottom = -274.0
+scale = Vector2(67.1498, 33.1643)
+
+[node name="Sprite2D" type="Sprite2D" parent="ColorRect"]
+position = Vector2(15.0411, 23.6736)
+scale = Vector2(0.00990077, 0.0237435)
+texture = ExtResource("1_k2yj5")
+
+[node name="Sprite2D2" type="Sprite2D" parent="ColorRect"]
+position = Vector2(24.5721, 23.8847)
+scale = Vector2(0.0103671, 0.0241465)
+texture = ExtResource("2_xic2l")
+
+[node name="credits" type="Label" parent="ColorRect"]
+layout_mode = 0
+offset_left = 17.8854
+offset_top = 10.3726
+offset_right = 1292.89
+offset_bottom = 462.373
+scale = Vector2(0.00387098, 0.0112319)
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 64
+text = "Music:
+
+Sounds:
+Berd
+"
+horizontal_alignment = 1
+
+[node name="back" type="Button" parent="ColorRect"]
+layout_mode = 0
+offset_left = 13.2986
+offset_top = 13.9608
+offset_right = 58.2986
+offset_bottom = 44.9608
+scale = Vector2(0.0528135, 0.102581)
+text = "back"
+script = ExtResource("3_s70hm")
+
+[node name="LinkButton" type="LinkButton" parent="ColorRect"]
+layout_mode = 0
+offset_left = 18.9874
+offset_top = 10.8852
+offset_right = 337.987
+offset_bottom = 50.8852
+scale = Vector2(0.0101476, 0.037864)
+text = "Disco Dancing Caravan - Dunderpatrullen"
+underline = 1
+uri = "https://www.youtube.com/watch?v=GwfiCyJ9EyQ"
+
+[node name="LinkButton2" type="LinkButton" parent="ColorRect"]
+layout_mode = 0
+offset_left = 19.9107
+offset_top = 13.7196
+offset_right = 338.911
+offset_bottom = 53.7196
+scale = Vector2(0.0101476, 0.037864)
+text = "berd wins a bet"
+underline = 1
+uri = "https://www.youtube.com/watch?v=QRo8mwB6uvo"

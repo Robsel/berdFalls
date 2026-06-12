@@ -1,0 +1,49 @@
+[gd_scene load_steps=10 format=3 uid="uid://c8xxscw6wmgje"]
+
+[ext_resource type="Texture2D" uid="uid://bs6fpgfmaafey" path="res://images/Qualle1.png" id="1_om1ch"]
+[ext_resource type="Texture2D" uid="uid://b0cr0fhj8cnnk" path="res://images/Qualle2.png" id="2_7kkqu"]
+[ext_resource type="Texture2D" uid="uid://cqhlgy1k3ljaf" path="res://images/Qualle3.png" id="3_sjdud"]
+[ext_resource type="Texture2D" uid="uid://cwjmauww8mujq" path="res://images/Qualle4.png" id="4_d7df2"]
+[ext_resource type="Texture2D" uid="uid://0476neblgkdj" path="res://images/Qualle5.png" id="5_jd4ek"]
+[ext_resource type="Texture2D" uid="uid://bsgfg4vk4e6ic" path="res://images/Qualle6.png" id="6_ql6u8"]
+[ext_resource type="Texture2D" uid="uid://dampknvfo0r0" path="res://images/Qualle7.png" id="7_37wol"]
+[ext_resource type="Texture2D" uid="uid://banyoxt53tpxk" path="res://images/Qualle8.png" id="8_6anym"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_8ap2s"]
+animations = [{
+"frames": [{
+"duration": 5.0,
+"texture": ExtResource("1_om1ch")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_7kkqu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_sjdud")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_d7df2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_jd4ek")
+}, {
+"duration": 0.6,
+"texture": ExtResource("6_ql6u8")
+}, {
+"duration": 0.6,
+"texture": ExtResource("7_37wol")
+}, {
+"duration": 0.6,
+"texture": ExtResource("8_6anym")
+}],
+"loop": true,
+"name": &"default",
+"speed": 3.0
+}]
+
+[node name="Qualle" type="Node2D"]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+sprite_frames = SubResource("SpriteFrames_8ap2s")
+frame = 1
+frame_progress = 0.153398

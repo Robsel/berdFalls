@@ -1,0 +1,107 @@
+[gd_scene load_steps=9 format=3 uid="uid://c62d3lxg1ls4r"]
+
+[ext_resource type="Texture2D" uid="uid://biyr6by2i548p" path="res://images/introberd.png" id="1_6j25d"]
+[ext_resource type="Script" uid="uid://weql0f52anug" path="res://color_rect.gd" id="2_jhct5"]
+[ext_resource type="Texture2D" uid="uid://b1as82kyhfcfu" path="res://images/bluberd.png" id="2_ra408"]
+[ext_resource type="Script" uid="uid://ca5to140b01dt" path="res://playbutton.gd" id="3_goguv"]
+[ext_resource type="Script" uid="uid://dtv01xyjtt0uc" path="res://creditbutton.gd" id="3_ra408"]
+[ext_resource type="VideoStream" uid="uid://cai7jmoc5akhh" path="res://videos/intro.ogv" id="4_ra408"]
+[ext_resource type="Script" uid="uid://brtql8ym7ly80" path="res://justlemme_play.gd" id="8_fmi5j"]
+
+[sub_resource type="GDScript" id="GDScript_jhct5"]
+
+[node name="Node2D" type="Node2D"]
+script = SubResource("GDScript_jhct5")
+
+[node name="ColorRect" type="ColorRect" parent="."]
+offset_left = -1205.0
+offset_top = -687.0
+offset_right = -1165.0
+offset_bottom = -647.0
+scale = Vector2(67.1498, 33.1643)
+script = ExtResource("2_jhct5")
+
+[node name="Sprite2D" type="Sprite2D" parent="ColorRect"]
+position = Vector2(13.0752, 25.0872)
+scale = Vector2(0.00990077, 0.0237435)
+texture = ExtResource("1_6j25d")
+
+[node name="Sprite2D2" type="Sprite2D" parent="ColorRect"]
+position = Vector2(22.6062, 25.2983)
+scale = Vector2(0.0103671, 0.0241465)
+texture = ExtResource("2_ra408")
+
+[node name="Label" type="Label" parent="ColorRect"]
+layout_mode = 0
+offset_left = 13.8794
+offset_top = 11.3375
+offset_right = 808.88
+offset_bottom = 440.338
+scale = Vector2(0.00953765, 0.0267036)
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 64
+text = "Berd wins a bet
+THE GAME
+
+"
+horizontal_alignment = 1
+
+[node name="credits" type="Label" parent="ColorRect"]
+layout_mode = 0
+offset_left = 9.84366
+offset_top = 11.8802
+offset_right = 1284.84
+offset_bottom = 463.88
+scale = Vector2(0.00387098, 0.0112319)
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 64
+text = "Music:
+Disco Dancing Caravan - Dunderpatrullen
+Sounds:
+Berd
+"
+horizontal_alignment = 1
+
+[node name="creditsbutton" type="Button" parent="ColorRect"]
+layout_mode = 0
+offset_left = 20.9383
+offset_top = 13.7196
+offset_right = 81.9383
+offset_bottom = 44.7196
+scale = Vector2(0.0754736, 0.0995833)
+text = "credits"
+script = ExtResource("3_ra408")
+
+[node name="Button" type="Button" parent="ColorRect"]
+layout_mode = 0
+offset_left = 13.4178
+offset_top = 23.851
+offset_right = 58.4178
+offset_bottom = 54.851
+scale = Vector2(0.2, 0.2)
+text = "Play!"
+script = ExtResource("3_goguv")
+
+[node name="justlemmePLAY" type="Button" parent="ColorRect"]
+layout_mode = 0
+offset_left = 13.8794
+offset_top = 17.157
+offset_right = 415.879
+offset_bottom = 105.157
+scale = Vector2(0.0193232, 0.0367653)
+text = "STOP THE MUSIC AND START THE GAME"
+script = ExtResource("8_fmi5j")
+
+[node name="VideoStreamPlayer" type="VideoStreamPlayer" parent="ColorRect"]
+layout_mode = 0
+offset_left = 9.30755
+offset_top = 10.855
+offset_right = 1929.31
+offset_bottom = 1090.86
+scale = Vector2(0.00899125, 0.018235)
+stream = ExtResource("4_ra408")
+
+[node name="Camera2D" type="Camera2D" parent="."]
+scale = Vector2(2, 2)
+
+[connection signal="finished" from="ColorRect/VideoStreamPlayer" to="ColorRect/Button" method="_on_video_stream_player_finished"]

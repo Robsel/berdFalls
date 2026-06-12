@@ -1,0 +1,41 @@
+[gd_scene load_steps=8 format=3 uid="uid://d00ke8c8sv0ex"]
+
+[ext_resource type="Script" uid="uid://ps6g21abv5fx" path="res://explosion.gd" id="1_ai44l"]
+[ext_resource type="Texture2D" uid="uid://ckt7x8tei4ple" path="res://images/barfboom1.png" id="1_tnik3"]
+[ext_resource type="Texture2D" uid="uid://cwt1dq6rvago7" path="res://images/barfboom2.png" id="2_ai44l"]
+[ext_resource type="Texture2D" uid="uid://wlx3dlbv4ywb" path="res://images/barfboom3.png" id="3_pdb5b"]
+[ext_resource type="Texture2D" uid="uid://cayl4drbus4d7" path="res://images/barfboom4.png" id="4_un8ld"]
+[ext_resource type="Texture2D" uid="uid://vi8af3fkvay2" path="res://images/barfboom5.png" id="5_1dd7t"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_2ml2m"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_tnik3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_ai44l")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_pdb5b")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_un8ld")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_1dd7t")
+}],
+"loop": false,
+"name": &"explode",
+"speed": 8.0
+}]
+
+[node name="Node2D" type="Node2D"]
+script = ExtResource("1_ai44l")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+sprite_frames = SubResource("SpriteFrames_2ml2m")
+animation = &"explode"
+frame = 4
+frame_progress = 1.0
+speed_scale = 1.4

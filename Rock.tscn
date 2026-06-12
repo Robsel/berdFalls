@@ -1,0 +1,22 @@
+[gd_scene load_steps=4 format=3 uid="uid://ccq340k3d4gdd"]
+
+[ext_resource type="Texture2D" uid="uid://cvbk1rw7h1fvj" path="res://images/rock1.png" id="1_ru2eq"]
+[ext_resource type="Texture2D" uid="uid://bagc6i76munfw" path="res://images/rock2.png" id="2_8rklr"]
+[ext_resource type="Texture2D" uid="uid://uur7tmun6n7f" path="res://images/rock3.png" id="3_ei1bd"]
+
+[node name="rockspawner" type="StaticBody2D"]
+
+[node name="RigidBody2D" type="RigidBody2D" parent="."]
+
+[node name="Sprite2D" type="Sprite2D" parent="RigidBody2D"]
+texture = ExtResource("1_ru2eq")
+
+[node name="RigidBody2D2" type="RigidBody2D" parent="."]
+
+[node name="Sprite2D" type="Sprite2D" parent="RigidBody2D2"]
+texture = ExtResource("2_8rklr")
+
+[node name="RigidBody2D3" type="RigidBody2D" parent="."]
+
+[node name="Sprite2D" type="Sprite2D" parent="RigidBody2D3"]
+texture = ExtResource("3_ei1bd")

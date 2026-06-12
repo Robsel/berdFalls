@@ -1,0 +1,21 @@
+[gd_scene load_steps=4 format=3 uid="uid://ca2qt8qqdu5g4"]
+
+[ext_resource type="Script" uid="uid://dqkdd5kxibha3" path="res://projectile.gd" id="1_e7peq"]
+[ext_resource type="Texture2D" uid="uid://dsr6m00yaktci" path="res://images/barf.png" id="1_t7eop"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_5m0qq"]
+radius = 24.0
+height = 90.0
+
+[node name="RigidBody2D" type="RigidBody2D"]
+collision_layer = 4
+collision_mask = 2
+script = ExtResource("1_e7peq")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("CapsuleShape2D_5m0qq")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(2, -15)
+scale = Vector2(0.249539, 0.33747)
+texture = ExtResource("1_t7eop")
