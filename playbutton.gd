@@ -2,7 +2,7 @@ extends Button
 
 @onready var video_player = get_node("../VideoStreamPlayer")  # assu
 @export var mainScene : PackedScene = preload("res://maingame.tscn")
-#sanitycheck for github
+#sanitycheck for gi
 func _ready():
 	self.pressed.connect(_on_button_pressed)
 	video_player.finished.connect(_on_video_finished)
