@@ -1,8 +1,8 @@
 [gd_scene load_steps=9 format=3 uid="uid://c62d3lxg1ls4r"]
 
-[ext_resource type="Texture2D" uid="uid://biyr6by2i548p" path="res://images/introberd.png" id="1_6j25d"]
+[ext_resource type="Texture2D" uid="uid://chlxymldebyqc" path="res://images/introberd.png" id="1_6j25d"]
 [ext_resource type="Script" uid="uid://weql0f52anug" path="res://color_rect.gd" id="2_jhct5"]
-[ext_resource type="Texture2D" uid="uid://b1as82kyhfcfu" path="res://images/bluberd.png" id="2_ra408"]
+[ext_resource type="Texture2D" uid="uid://ck6eiihw1mt48" path="res://images/bluberd.png" id="2_ra408"]
 [ext_resource type="Script" uid="uid://ca5to140b01dt" path="res://playbutton.gd" id="3_goguv"]
 [ext_resource type="Script" uid="uid://dtv01xyjtt0uc" path="res://creditbutton.gd" id="3_ra408"]
 [ext_resource type="VideoStream" uid="uid://cai7jmoc5akhh" path="res://videos/intro.ogv" id="4_ra408"]
@@ -81,6 +81,17 @@ offset_bottom = 54.851
 scale = Vector2(0.2, 0.2)
 text = "Play!"
 script = ExtResource("3_goguv")
+
+[node name="timer" type="Label" parent="ColorRect/Button"]
+layout_mode = 0
+offset_left = -14.0732
+offset_top = -20.5042
+offset_right = 261.927
+offset_bottom = 28.4958
+scale = Vector2(0.26724, 0.701557)
+text = "aligning music with game: 
+uuhhhhh"
+horizontal_alignment = 1
 
 [node name="justlemmePLAY" type="Button" parent="ColorRect"]
 layout_mode = 0

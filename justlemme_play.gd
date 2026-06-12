@@ -3,6 +3,7 @@ extends Button
 @onready var video_player = get_node("../VideoStreamPlayer")
 @export var mainScene : PackedScene = preload("res://maingame.tscn")
 
+
 func _ready():
 	self.pressed.connect(_on_button_pressed)
 	video_player.finished.connect(_on_video_finished)
@@ -10,9 +11,10 @@ func _ready():
 	video_player.autoplay = false
 
 func _on_button_pressed():
-	self.visible = false
-	video_player.visible = true
-	video_player.play()
+		get_node("/root/StartupMusic").queue_free()
+		self.visible = false
+		video_player.visible = true
+		video_player.play()
 
 func _on_video_finished():
 	var tree = get_tree()
